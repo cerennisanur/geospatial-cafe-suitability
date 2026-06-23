@@ -1,17 +1,4 @@
-Görseli inceledim, projenin tüm dosyaları ve az önce konuştuğumuz o devasa `geo_env` klasörü ile `data` dosyaları GitHub'a yüklenmiş fakat `README.md` dosyasının içi boş kalmış ya da Git dosyayı tam yakalayamamış. Hiç sorun değil, bunu GitHub arayüzü üzerinden tarayıcıda doğrudan düzeltebiliriz!
 
-Şu an ekranında açık olan o sayfada (tarayıcında) şu adımları izleyerek hazırladığımız şık yazıyı ekleyebilirsin:
-
-### 1. Adım: GitHub Üzerinde Düzenleme Modunu Aç
-
-1. Dosya listesinde bulunan **`README.md`** yazısının üzerine tıkla. Dosya açılacaktır (şu an içi boş görünecektir).
-2. Sağ üst köşede bulunan **Kalem (Edit this file)** ikonuna tıkla.
-
-### 2. Adım: Yazıyı Yapıştır
-
-Açılan metin düzenleyici alanının içerisine aşağıdaki metnin **tamamını** kopyala ve yapıştır:
-
-```markdown
 # ☕ Geospatial Cafe Suitability Analysis (Geo-Spatial MCDA)
 
 Bu proje, belirli bir bölge (varsayılan olarak Kadıköy, İstanbul) için **Ağırlıklı Çok Kriterli Karar Analizi (MCDA)** ve **Mekansal Veri Bilimi** yöntemlerini kullanarak en optimize yeni kafe lokasyonlarını tespit eden modüler bir web/veri analitiği uygulamasıdır. 
